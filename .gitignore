@@ -1,0 +1,6 @@
+# Base de datos
+produccion.sqlite3
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
